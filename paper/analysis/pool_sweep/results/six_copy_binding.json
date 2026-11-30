@@ -1,0 +1,412 @@
+{
+  "generated_at": "2026-10-30T22:55:19+0900",
+  "environment": {
+    "python": "3.11.1",
+    "python_executable": "python",
+    "os": "Windows 10 (10.0.19045)",
+    "cpu": "11th Gen Intel(R) Core(TM) i7-11700KF @ 3.60GHz",
+    "cpu_count": 16,
+    "packages": {
+      "numpy": "1.26.4",
+      "scipy": "1.17.1",
+      "qiskit": "1.2.4",
+      "qiskit_ibm_runtime": "0.30.0",
+      "matplotlib": null
+    }
+  },
+  "solver": {
+    "path": "paper\\analysis\\reproducibility\\solver_snapshot\\flexric\\xApp\\dqna_ts.py",
+    "sha256": "f494a86ea5965841bfd59c221d62e44feb1dc8571c36413164006f5980a98cbf",
+    "modified": false
+  },
+  "configuration": {
+    "copies": 6,
+    "logical_qubits": 102,
+    "measured_bits": 90,
+    "instance_family": "4 UE x 3 O-RU, cap 2, lambda 3, AQ^2 (k=2)",
+    "parameters": "one ParameterVector theta[12] shared by all six copies",
+    "backend": "ibm_fez snapshot (fez/common.py load_fez)",
+    "optimization_level": 2,
+    "seed_transpiler": 2,
+    "scheduling_method": "asap",
+    "composite_shots": 19,
+    "shots_required": 114
+  },
+  "one_time_preparation_ms": {
+    "template_build": 49.7239,
+    "fez_transpile_and_schedule": 102552.8365
+  },
+  "template": {
+    "num_qubits": 156,
+    "instructions": 854873,
+    "cz": 176423,
+    "delay": 106807,
+    "depth": 112346,
+    "parameters": 12,
+    "parameterized_gates": 720,
+    "count_ops": {
+      "sx": 374181,
+      "rz": 193637,
+      "cz": 176423,
+      "delay": 106807,
+      "x": 3735,
+      "measure": 90
+    },
+    "duration_dt": 1036611,
+    "duration_ms": 4.146444
+  },
+  "qpu_active_projection": {
+    "parameterized_template": {
+      "duration_dt": 1036611,
+      "composite_shot_ms": 4.146444,
+      "active_ms_19_shots": 78.78243599999999,
+      "cz": 176423,
+      "depth": 112346
+    },
+    "numeric_reference_t1_3": {
+      "duration_dt": 768252,
+      "duration_ms": 3.073008,
+      "active_ms": 58.387152,
+      "cz": 175316,
+      "depth": 82444,
+      "source": "results/t1_fez_sweep.json (level 2, seed 2, R=6; numeric qxapp_reference_circuit.qpy)"
+    },
+    "bound_duration_identical_for_all_timed_inputs": true,
+    "distinct_bound_durations_dt": [
+      1036611
+    ]
+  },
+  "per_input_host_update": {
+    "angle_copy_inplace_bind": {
+      "median_ms": 492.12485000000004,
+      "p95_ms": 587.768355,
+      "min_ms": 293.0259,
+      "max_ms": 611.1767,
+      "mean_ms": 486.38596299999995,
+      "reps": 100,
+      "warmups": 5
+    },
+    "angle_copy_returning_bind": {
+      "median_ms": 486.3224,
+      "p95_ms": 584.456115,
+      "min_ms": 291.3801,
+      "max_ms": 639.4752,
+      "mean_ms": 483.20799700000003,
+      "reps": 100,
+      "warmups": 5
+    },
+    "components": {
+      "angle_arithmetic": {
+        "median_ms": 0.0088,
+        "p95_ms": 0.009505,
+        "min_ms": 0.0084,
+        "max_ms": 0.0138,
+        "mean_ms": 0.00893,
+        "reps": 100,
+        "warmups": 5
+      },
+      "template_copy": {
+        "median_ms": 478.87315,
+        "p95_ms": 584.12418,
+        "min_ms": 285.3009,
+        "max_ms": 598.6639,
+        "mean_ms": 472.98607400000003,
+        "reps": 100,
+        "warmups": 5
+      },
+      "inplace_bind": {
+        "median_ms": 5.08825,
+        "p95_ms": 5.85002,
+        "min_ms": 4.9038,
+        "max_ms": 6.2072,
+        "mean_ms": 5.23102,
+        "reps": 100,
+        "warmups": 5
+      }
+    },
+    "inputs": "105 rate matrices cycled, a different matrix every rep (Round7 first; rng 20261030 uniform/sparse/dominant_cell/scale_skew)",
+    "gc": "default (enabled)"
+  },
+  "reference_not_in_interval": {
+    "qpy_serialisation_of_bound_circuit": {
+      "median_ms": 5266.4076000000005,
+      "p95_ms": 5350.21817,
+      "min_ms": 5150.45,
+      "max_ms": 5382.6679,
+      "mean_ms": 5266.37752,
+      "reps": 30,
+      "warmups": 3
+    },
+    "qpy_bytes": 43500420
+  },
+  "correctness": {
+    "routed_copies_qubit_disjoint": false,
+    "physical_qubits_per_copy": null,
+    "method": "instruction-by-instruction substitution check of every parameterized gate; per-copy exact simulation (T12 DynSim) of the bound routed circuit restricted to that copy's qubit-disjoint component, 15-bit measured distribution vs the logical numeric v5 circuit (TVD)",
+    "inputs": [
+      {
+        "input": "round7",
+        "rate": [
+          [
+            17.01,
+            0.0,
+            1.19
+          ],
+          [
+            4.55,
+            0.0,
+            2.58
+          ],
+          [
+            0.0,
+            5.78,
+            1.8
+          ],
+          [
+            1.4,
+            0.0,
+            13.77
+          ]
+        ],
+        "substitution": {
+          "ok": true,
+          "parameterized_instructions_checked": 720,
+          "max_abs_diff": 0.0
+        },
+        "bound_duration_dt": 1036611,
+        "bound_cz": 176423
+      },
+      {
+        "input": "uniform_0",
+        "rate": [
+          [
+            9.320746975775439,
+            12.260807664400307,
+            3.932250310701264
+          ],
+          [
+            9.494504459468892,
+            19.587900655559704,
+            5.049147191914134
+          ],
+          [
+            18.094145371945647,
+            13.085648917339576,
+            3.546513704540395
+          ],
+          [
+            6.515243782159484,
+            1.6774887636397051,
+            1.9110567302333492
+          ]
+        ],
+        "substitution": {
+          "ok": true,
+          "parameterized_instructions_checked": 720,
+          "max_abs_diff": 0.0
+        },
+        "bound_duration_dt": 1036611,
+        "bound_cz": 176423
+      },
+      {
+        "input": "sparse_1",
+        "rate": [
+          [
+            0.450776672457025,
+            0.0,
+            0.0
+          ],
+          [
+            7.861598195447474,
+            0.0,
+            2.124182170734714
+          ],
+          [
+            0.8561206849583591,
+            6.948896583296548,
+            0.0
+          ],
+          [
+            0.0,
+            17.762502259388672,
+            0.0
+          ]
+        ],
+        "substitution": {
+          "ok": true,
+          "parameterized_instructions_checked": 720,
+          "max_abs_diff": 0.0
+        },
+        "bound_duration_dt": 1036611,
+        "bound_cz": 176423
+      },
+      {
+        "input": "dominant_cell_2",
+        "rate": [
+          [
+            15.705538277338302,
+            1.4219505890256956,
+            1.7948997542565444
+          ],
+          [
+            15.36819775262223,
+            1.316253234666645,
+            0.2372047430345885
+          ],
+          [
+            15.677227912542746,
+            1.6713488779897878,
+            1.4263917726337099
+          ],
+          [
+            15.085143976929075,
+            1.048155758081782,
+            1.9295677951334447
+          ]
+        ],
+        "substitution": {
+          "ok": true,
+          "parameterized_instructions_checked": 720,
+          "max_abs_diff": 0.0
+        },
+        "bound_duration_dt": 1036611,
+        "bound_cz": 176423
+      },
+      {
+        "input": "scale_skew_3",
+        "rate": [
+          [
+            105.98985587773966,
+            145.37470887446986,
+            114.97204682069602
+          ],
+          [
+            107.57632888870342,
+            0.001168823851486648,
+            54.35476142112071
+          ],
+          [
+            0.6866241069275459,
+            0.0012306542549163505,
+            0.7494182397873972
+          ],
+          [
+            1.150778540098522,
+            106.68866807754911,
+            1.1823091084013664
+          ]
+        ],
+        "substitution": {
+          "ok": true,
+          "parameterized_instructions_checked": 720,
+          "max_abs_diff": 0.0
+        },
+        "bound_duration_dt": 1036611,
+        "bound_cz": 176423
+      },
+      {
+        "input": "uniform_4",
+        "rate": [
+          [
+            1.9516594418518785,
+            8.856200845837174,
+            10.109140097172489
+          ],
+          [
+            2.6721386514070766,
+            18.392836991689478,
+            12.44656677317103
+          ],
+          [
+            7.875230902714425,
+            13.478603777699401,
+            12.278009839045922
+          ],
+          [
+            15.404498665927857,
+            12.535882715010587,
+            2.7403419025184417
+          ]
+        ],
+        "substitution": {
+          "ok": true,
+          "parameterized_instructions_checked": 720,
+          "max_abs_diff": 0.0
+        },
+        "bound_duration_dt": 1036611,
+        "bound_cz": 176423
+      },
+      {
+        "input": "sparse_5",
+        "rate": [
+          [
+            7.891016449788095,
+            3.3987736545653657,
+            0.0
+          ],
+          [
+            7.578130657989213,
+            0.0,
+            16.780596946477168
+          ],
+          [
+            9.826186038971901,
+            16.302576295897765,
+            0.0
+          ],
+          [
+            11.168718221678107,
+            0.0,
+            0.0
+          ]
+        ],
+        "substitution": {
+          "ok": true,
+          "parameterized_instructions_checked": 720,
+          "max_abs_diff": 0.0
+        },
+        "bound_duration_dt": 1036611,
+        "bound_cz": 176423
+      },
+      {
+        "input": "dominant_cell_6",
+        "rate": [
+          [
+            1.911011996349166,
+            1.2342234912570402,
+            16.385198986053247
+          ],
+          [
+            1.053290291578419,
+            0.7609427792623025,
+            16.907495552215416
+          ],
+          [
+            1.5675520033032722,
+            0.6194418844126424,
+            16.135165539381667
+          ],
+          [
+            1.6376670448738673,
+            0.07439604383464116,
+            16.60696946006625
+          ]
+        ],
+        "substitution": {
+          "ok": true,
+          "parameterized_instructions_checked": 720,
+          "max_abs_diff": 0.0
+        },
+        "bound_duration_dt": 1036611,
+        "bound_cz": 176423
+      }
+    ],
+    "negative_control": null
+  },
+  "excluded": [
+    "QPU job submission, network transfer and queueing",
+    "qubit reset and shot repetition delay",
+    "readout post-processing of the 114 samples (decode, feasibility, dedup, rank)"
+  ],
+  "elapsed_seconds": 667.3206784725189
+}

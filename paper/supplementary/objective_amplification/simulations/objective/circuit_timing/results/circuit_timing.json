@@ -1,0 +1,836 @@
+{
+  "kind": "ideal scheduled-circuit estimate on a frozen backend snapshot; not a hardware measurement",
+  "generated_at": "2026-11-10T01:50:46+0900",
+  "environment": {
+    "python": "3.11.1",
+    "platform": "Windows-10-10.0.19045-SP0",
+    "packages": {
+      "qiskit": "1.2.4",
+      "qiskit-ibm-runtime": "0.30.0",
+      "numpy": "1.26.4",
+      "rustworkx": "0.18.1"
+    }
+  },
+  "sources": {
+    "solver": "reproducibility\\archived\\flexric\\xApp\\dqna_ts.py",
+    "solver_sha256": "f494a86ea5965841bfd59c221d62e44feb1dc8571c36413164006f5980a98cbf",
+    "archived_csv": "objective\\assignment_probabilities.csv",
+    "archived_csv_sha256": "958abe71a97ec307f2aa71530b28ef0825d71302ddf4c7f666b6522baba379ae",
+    "fez_inputs": {
+      "inputs/qxapp_reference_circuit.qpy": "a4f4a40b183076be93e9fd57a7453fa8e2ec5c61b3c90b0ca69606de8018a990",
+      "snapshot/conf_fez.json": "74e356537d86a2d6ca057a954556e5d140f2aeeca6c447a71a5710af6d45093f",
+      "snapshot/props_fez.json": "7657d388bba0530c0c3cb7ebbb55d4f66c7cf5d21f81e55b4f97aaaf804b8693"
+    },
+    "this_script_sha256": "711de28d622366d945cf7137160319fcaf8d30fb469f071b00c0733e9cd4034d"
+  },
+  "settings": {
+    "rate": [
+      [
+        17.01,
+        0.0,
+        1.19
+      ],
+      [
+        4.55,
+        0.0,
+        2.58
+      ],
+      [
+        0.0,
+        5.78,
+        1.8
+      ],
+      [
+        1.4,
+        0.0,
+        13.77
+      ]
+    ],
+    "cap": 2,
+    "lambda_objective": 3.0,
+    "aa_rounds": 2,
+    "backend": "ibm_fez snapshot (FakeBackendV2, conf/props in reproducibility/fez/snapshot)",
+    "backend_qubits": 156,
+    "dt_seconds": 4e-09,
+    "optimization_level": 2,
+    "seed_transpiler": 2,
+    "scheduling_method": "asap",
+    "sensitivity_seeds": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "copies_per_shot": 1,
+    "measurement": "included: assign[0:8] + all aux, at the end of the circuit",
+    "reset_and_repetition_delay": "excluded",
+    "excluded": "classical input processing, upload, compilation, queueing, network, readout transfer",
+    "acceptance": "every measured aux bit = 0",
+    "bit_order": "basis index bit i = assign qubit i; bitstring printed q7..q0 = UE4, UE3, UE2, UE1",
+    "optimum": "index 144 = 10010000"
+  },
+  "variants": {
+    "objective": "archived reference circuit (qpy) = v5_build_iteration_circuit(RATE, 2, 3.0, 2); 17 qubits",
+    "lambda0": "v5_build_iteration_circuit(RATE, 2, 0.0, 2): rotations skipped, aux6 and 7/15-control reflections kept; 17 qubits",
+    "constraint": "rotations and aux6 removed; S_G on bad[0:3], S_0 on assign[0:8] + bad[0:3]; 16 qubits"
+  },
+  "reproduction": {
+    "objective_reference_vs_builder_statevector_fidelity": 1.0000000000000102,
+    "csv_utility_matches_rate": true,
+    "csv_feasibility_matches": true,
+    "feasible_count": 54,
+    "constraint_vs_lambda0_joint_accepted_max_abs_diff": 1.0061396160665481e-15,
+    "analytic": {
+      "constraint_acceptance": 0.9958847736625515,
+      "objective_acceptance": 0.8226232957368411,
+      "objective_conditional_optimum": 0.2432934903321112
+    }
+  },
+  "distributions": {
+    "constraint": {
+      "measured_qubits": 14,
+      "total_probability": 1.0000000000000484,
+      "acceptance_probability": 0.9958847736625996,
+      "conditional_optimum_probability": 0.01851851851851857,
+      "shot_optimum_probability": 0.018442310623381527,
+      "accepted_infeasible_mass": 5.585455447480165e-32,
+      "accepted_support_size": 54,
+      "max_abs_diff_vs_archived_csv": 1.5785983631388945e-15,
+      "argmax_conditional": 18
+    },
+    "lambda0": {
+      "measured_qubits": 15,
+      "total_probability": 1.0000000000000009,
+      "acceptance_probability": 0.9958847736625522,
+      "conditional_optimum_probability": 0.01851851851851849,
+      "shot_optimum_probability": 0.01844231062338057,
+      "accepted_infeasible_mass": 7.550526270405582e-32,
+      "accepted_support_size": 54,
+      "max_abs_diff_vs_archived_csv": 1.5681900222830336e-15,
+      "argmax_conditional": 18
+    },
+    "objective": {
+      "measured_qubits": 15,
+      "total_probability": 1.000000000000005,
+      "acceptance_probability": 0.8226232957368453,
+      "conditional_optimum_probability": 0.24329349033210973,
+      "shot_optimum_probability": 0.20013889284832043,
+      "accepted_infeasible_mass": 9.203106028279691e-32,
+      "accepted_support_size": 54,
+      "max_abs_diff_vs_archived_csv": 4.987411308596257e-15,
+      "argmax_conditional": 144
+    }
+  },
+  "structure": {
+    "constraint": {
+      "logical_qubits": 16,
+      "logical_flattened": {
+        "count_ops": {
+          "ccx": 140,
+          "ch": 20,
+          "h": 1,
+          "mcx": 370,
+          "mcx_recursive": 4,
+          "ry": 20,
+          "x": 507
+        },
+        "size": 1062,
+        "depth": 546
+      },
+      "unrouted_basis_o0": {
+        "optimization_level": 0,
+        "count_ops": {
+          "cz": 12244,
+          "rz": 75164,
+          "sx": 31093,
+          "x": 507
+        },
+        "size": 119008,
+        "depth": 79011,
+        "cz": 12244,
+        "two_qubit_depth": 10227
+      },
+      "unrouted_basis_o2": {
+        "optimization_level": 2,
+        "count_ops": {
+          "cz": 12096,
+          "rz": 18288,
+          "sx": 24074,
+          "x": 865
+        },
+        "size": 55323,
+        "depth": 37625,
+        "cz": 12096,
+        "two_qubit_depth": 10091
+      }
+    },
+    "lambda0": {
+      "logical_qubits": 17,
+      "logical_flattened": {
+        "count_ops": {
+          "ccx": 140,
+          "ch": 20,
+          "h": 1,
+          "mcx": 370,
+          "mcx_recursive": 4,
+          "ry": 20,
+          "x": 539
+        },
+        "size": 1094,
+        "depth": 548
+      },
+      "unrouted_basis_o0": {
+        "optimization_level": 0,
+        "count_ops": {
+          "cz": 12552,
+          "rz": 77046,
+          "sx": 31865,
+          "x": 539
+        },
+        "size": 122002,
+        "depth": 81441,
+        "cz": 12552,
+        "two_qubit_depth": 10543
+      },
+      "unrouted_basis_o2": {
+        "optimization_level": 2,
+        "count_ops": {
+          "cz": 12404,
+          "rz": 18680,
+          "sx": 24706,
+          "x": 877
+        },
+        "size": 56667,
+        "depth": 38868,
+        "cz": 12404,
+        "two_qubit_depth": 10407
+      }
+    },
+    "objective": {
+      "logical_qubits": 17,
+      "logical_flattened": {
+        "count_ops": {
+          "ccx": 220,
+          "ch": 20,
+          "h": 1,
+          "mcx": 370,
+          "mcx_recursive": 4,
+          "ry": 100,
+          "x": 639
+        },
+        "size": 1354,
+        "depth": 593
+      },
+      "unrouted_basis_o0": {
+        "optimization_level": 0,
+        "count_ops": {
+          "cz": 13032,
+          "rz": 80086,
+          "sx": 33145,
+          "x": 639
+        },
+        "size": 126902,
+        "depth": 82306,
+        "cz": 13032,
+        "two_qubit_depth": 10655
+      },
+      "unrouted_basis_o2": {
+        "optimization_level": 2,
+        "count_ops": {
+          "cz": 12884,
+          "rz": 19720,
+          "sx": 25674,
+          "x": 940
+        },
+        "size": 59218,
+        "depth": 39343,
+        "cz": 12884,
+        "two_qubit_depth": 10519
+      }
+    }
+  },
+  "blocks_unrouted_o0": [
+    {
+      "block": "V3 (one UE)",
+      "qubits": 2,
+      "cz_unrouted_o0": 1,
+      "size_unrouted_o0": 24,
+      "depth_unrouted_o0": 17,
+      "two_qubit_depth_unrouted_o0": 1
+    },
+    {
+      "block": "feasibility compute",
+      "qubits": 14,
+      "cz_unrouted_o0": 2372,
+      "size_unrouted_o0": 23006,
+      "depth_unrouted_o0": 15233,
+      "two_qubit_depth_unrouted_o0": 1975
+    },
+    {
+      "block": "utility rotations (8 MCRY + X wraps)",
+      "qubits": 15,
+      "cz_unrouted_o0": 96,
+      "size_unrouted_o0": 980,
+      "depth_unrouted_o0": 178,
+      "two_qubit_depth_unrouted_o0": 24
+    },
+    {
+      "block": "S_G objective (7 controls)",
+      "qubits": 9,
+      "cz_unrouted_o0": 104,
+      "size_unrouted_o0": 1006,
+      "depth_unrouted_o0": 714,
+      "two_qubit_depth_unrouted_o0": 95
+    },
+    {
+      "block": "S_0 objective (15 controls)",
+      "qubits": 17,
+      "cz_unrouted_o0": 232,
+      "size_unrouted_o0": 2238,
+      "depth_unrouted_o0": 1762,
+      "two_qubit_depth_unrouted_o0": 226
+    },
+    {
+      "block": "S_G constraint (3 controls)",
+      "qubits": 5,
+      "cz_unrouted_o0": 14,
+      "size_unrouted_o0": 125,
+      "depth_unrouted_o0": 108,
+      "two_qubit_depth_unrouted_o0": 14
+    },
+    {
+      "block": "S_0 constraint (11 controls)",
+      "qubits": 13,
+      "cz_unrouted_o0": 168,
+      "size_unrouted_o0": 1622,
+      "depth_unrouted_o0": 1250,
+      "two_qubit_depth_unrouted_o0": 162
+    }
+  ],
+  "block_applications_per_circuit": {
+    "objective": {
+      "V3 (one UE)": 20,
+      "feasibility compute": 5,
+      "utility rotations (8 MCRY + X wraps)": 5,
+      "S_G objective (7 controls)": 2,
+      "S_0 objective (15 controls)": 2
+    },
+    "lambda0": {
+      "V3 (one UE)": 20,
+      "feasibility compute": 5,
+      "S_G objective (7 controls)": 2,
+      "S_0 objective (15 controls)": 2
+    },
+    "constraint": {
+      "V3 (one UE)": 20,
+      "feasibility compute": 5,
+      "S_G constraint (3 controls)": 2,
+      "S_0 constraint (11 controls)": 2
+    }
+  },
+  "utility_rotations_per_A": 8,
+  "historical_objective_single_copy": {
+    "duration_dt": 702408,
+    "depth": 70909,
+    "size": 154034,
+    "cz": 33090,
+    "matches": true
+  },
+  "fez_main_seed": {
+    "constraint": {
+      "variant": "constraint",
+      "seed": 2,
+      "compile_seconds": 27.161449700128287,
+      "count_ops": {
+        "cz": 30597,
+        "delay": 17697,
+        "measure": 14,
+        "rz": 29982,
+        "sx": 63865,
+        "x": 593
+      },
+      "size_including_delays": 142748,
+      "size_excluding_delays": 125051,
+      "two_qubit_gates": 30597,
+      "cz": 30597,
+      "depth_including_delays": 69202,
+      "depth_excluding_delays": 68516,
+      "two_qubit_depth": 24470,
+      "physical_qubits_touched": 16,
+      "logical_to_physical_final": [
+        50,
+        51,
+        52,
+        58,
+        68,
+        69,
+        70,
+        71,
+        72,
+        78,
+        86,
+        87,
+        88,
+        89,
+        97,
+        107
+      ],
+      "duration_dt": 682476,
+      "duration_us": 2729.904,
+      "schedule": {
+        "makespan_dt": 682476,
+        "unitary_end_dt": 682086,
+        "unitary_end_us": 2728.344,
+        "first_measure_start_dt": 663360,
+        "critical_path_ops": 66462,
+        "critical_path_by_type": {
+          "cz": {
+            "count": 24468,
+            "time_us": 2055.312
+          },
+          "measure": {
+            "count": 1,
+            "time_us": 1.56
+          },
+          "rz": {
+            "count": 13950,
+            "time_us": 0.0
+          },
+          "sx": {
+            "count": 27938,
+            "time_us": 670.5120000000001
+          },
+          "x": {
+            "count": 105,
+            "time_us": 2.52
+          }
+        },
+        "critical_path_unaccounted_dt": 0
+      },
+      "gate_durations": {
+        "cz": {
+          "count": 30597,
+          "duration_ns_min": 84.0,
+          "duration_ns_median": 84.0,
+          "duration_ns_max": 84.0,
+          "serial_sum_us": 2570.1480000005854
+        },
+        "measure": {
+          "count": 14,
+          "duration_ns_min": 1560.0,
+          "duration_ns_median": 1560.0,
+          "duration_ns_max": 1560.0,
+          "serial_sum_us": 21.839999999999993
+        },
+        "rz": {
+          "count": 29982,
+          "duration_ns_min": 0.0,
+          "duration_ns_median": 0.0,
+          "duration_ns_max": 0.0,
+          "serial_sum_us": 0.0
+        },
+        "sx": {
+          "count": 63865,
+          "duration_ns_min": 24.0,
+          "duration_ns_median": 24.0,
+          "duration_ns_max": 24.0,
+          "serial_sum_us": 1532.7599999997465
+        },
+        "x": {
+          "count": 593,
+          "duration_ns_min": 24.0,
+          "duration_ns_median": 24.0,
+          "duration_ns_max": 24.0,
+          "serial_sum_us": 14.23200000000005
+        }
+      }
+    },
+    "lambda0": {
+      "variant": "lambda0",
+      "seed": 2,
+      "compile_seconds": 26.503453699871898,
+      "count_ops": {
+        "cz": 31976,
+        "delay": 18373,
+        "measure": 15,
+        "rz": 31113,
+        "sx": 66678,
+        "x": 631
+      },
+      "size_including_delays": 148786,
+      "size_excluding_delays": 130413,
+      "two_qubit_gates": 31976,
+      "cz": 31976,
+      "depth_including_delays": 71093,
+      "depth_excluding_delays": 70383,
+      "two_qubit_depth": 25403,
+      "physical_qubits_touched": 21,
+      "logical_to_physical_final": [
+        83,
+        84,
+        85,
+        86,
+        87,
+        96,
+        97,
+        103,
+        104,
+        105,
+        106,
+        107,
+        108,
+        109,
+        117,
+        125,
+        126
+      ],
+      "duration_dt": 706344,
+      "duration_us": 2825.376,
+      "schedule": {
+        "makespan_dt": 706344,
+        "unitary_end_dt": 705954,
+        "unitary_end_us": 2823.8160000000003,
+        "first_measure_start_dt": 654909,
+        "critical_path_ops": 68440,
+        "critical_path_by_type": {
+          "cz": {
+            "count": 25400,
+            "time_us": 2133.6000000000004
+          },
+          "measure": {
+            "count": 1,
+            "time_us": 1.56
+          },
+          "rz": {
+            "count": 14280,
+            "time_us": 0.0
+          },
+          "sx": {
+            "count": 28622,
+            "time_us": 686.9280000000001
+          },
+          "x": {
+            "count": 137,
+            "time_us": 3.2880000000000003
+          }
+        },
+        "critical_path_unaccounted_dt": 0
+      },
+      "gate_durations": {
+        "cz": {
+          "count": 31976,
+          "duration_ns_min": 84.0,
+          "duration_ns_median": 84.0,
+          "duration_ns_max": 84.0,
+          "serial_sum_us": 2685.984000000615
+        },
+        "measure": {
+          "count": 15,
+          "duration_ns_min": 1560.0,
+          "duration_ns_median": 1560.0,
+          "duration_ns_max": 1560.0,
+          "serial_sum_us": 23.39999999999999
+        },
+        "rz": {
+          "count": 31113,
+          "duration_ns_min": 0.0,
+          "duration_ns_median": 0.0,
+          "duration_ns_max": 0.0,
+          "serial_sum_us": 0.0
+        },
+        "sx": {
+          "count": 66678,
+          "duration_ns_min": 24.0,
+          "duration_ns_median": 24.0,
+          "duration_ns_max": 24.0,
+          "serial_sum_us": 1600.2719999995895
+        },
+        "x": {
+          "count": 631,
+          "duration_ns_min": 24.0,
+          "duration_ns_median": 24.0,
+          "duration_ns_max": 24.0,
+          "serial_sum_us": 15.144000000000055
+        }
+      }
+    },
+    "objective": {
+      "variant": "objective",
+      "seed": 2,
+      "compile_seconds": 27.767218000255525,
+      "count_ops": {
+        "cz": 33090,
+        "delay": 18984,
+        "measure": 15,
+        "rz": 32408,
+        "sx": 68918,
+        "x": 619
+      },
+      "size_including_delays": 154034,
+      "size_excluding_delays": 135050,
+      "two_qubit_gates": 33090,
+      "cz": 33090,
+      "depth_including_delays": 70909,
+      "depth_excluding_delays": 70173,
+      "two_qubit_depth": 25279,
+      "physical_qubits_touched": 17,
+      "logical_to_physical_final": [
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        57,
+        58,
+        66,
+        67,
+        68,
+        69,
+        70,
+        71,
+        78,
+        88,
+        89
+      ],
+      "duration_dt": 702408,
+      "duration_us": 2809.632,
+      "schedule": {
+        "makespan_dt": 702408,
+        "unitary_end_dt": 702018,
+        "unitary_end_us": 2808.072,
+        "first_measure_start_dt": 686646,
+        "critical_path_ops": 68056,
+        "critical_path_by_type": {
+          "cz": {
+            "count": 25276,
+            "time_us": 2123.184
+          },
+          "measure": {
+            "count": 1,
+            "time_us": 1.56
+          },
+          "rz": {
+            "count": 14242,
+            "time_us": 0.0
+          },
+          "sx": {
+            "count": 28429,
+            "time_us": 682.296
+          },
+          "x": {
+            "count": 108,
+            "time_us": 2.5920000000000005
+          }
+        },
+        "critical_path_unaccounted_dt": 0
+      },
+      "gate_durations": {
+        "cz": {
+          "count": 33090,
+          "duration_ns_min": 84.0,
+          "duration_ns_median": 84.0,
+          "duration_ns_max": 84.0,
+          "serial_sum_us": 2779.5600000006393
+        },
+        "measure": {
+          "count": 15,
+          "duration_ns_min": 1560.0,
+          "duration_ns_median": 1560.0,
+          "duration_ns_max": 1560.0,
+          "serial_sum_us": 23.39999999999999
+        },
+        "rz": {
+          "count": 32408,
+          "duration_ns_min": 0.0,
+          "duration_ns_median": 0.0,
+          "duration_ns_max": 0.0,
+          "serial_sum_us": 0.0
+        },
+        "sx": {
+          "count": 68918,
+          "duration_ns_min": 24.0,
+          "duration_ns_median": 24.0,
+          "duration_ns_max": 24.0,
+          "serial_sum_us": 1654.0319999994645
+        },
+        "x": {
+          "count": 619,
+          "duration_ns_min": 24.0,
+          "duration_ns_median": 24.0,
+          "duration_ns_max": 24.0,
+          "serial_sum_us": 14.856000000000053
+        }
+      }
+    }
+  },
+  "fez_seed_sweep_summary": {
+    "constraint": {
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "duration_us_min": 2715.036,
+      "duration_us_median": 2735.13,
+      "duration_us_max": 2797.476,
+      "best_seed": 9,
+      "cz_min": 30224,
+      "cz_median": 30507.0,
+      "cz_max": 30939
+    },
+    "lambda0": {
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "duration_us_min": 2746.9200000000005,
+      "duration_us_median": 2814.954,
+      "duration_us_max": 2858.844,
+      "best_seed": 3,
+      "cz_min": 30724,
+      "cz_median": 31443.5,
+      "cz_max": 31976
+    },
+    "objective": {
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "duration_us_min": 2809.632,
+      "duration_us_median": 2887.626,
+      "duration_us_max": 2941.532,
+      "best_seed": 2,
+      "cz_min": 32472,
+      "cz_median": 32940.5,
+      "cz_max": 33105
+    },
+    "paired_differences": {
+      "lambda0_minus_constraint": {
+        "same_seed_diff_us": {
+          "0": 79.14000000000033,
+          "1": 133.42799999999988,
+          "2": 95.47200000000021,
+          "3": 9.792000000000371,
+          "4": 97.5,
+          "5": 33.91199999999935,
+          "6": 61.00799999999981,
+          "7": -11.543999999999869,
+          "8": 50.86799999999994,
+          "9": 52.488000000000284
+        },
+        "diff_us_min": -11.543999999999869,
+        "diff_us_median": 56.74800000000005,
+        "diff_us_max": 133.42799999999988,
+        "rel_median": 0.02073186347588707,
+        "seeds_with_positive_diff": 9
+      },
+      "objective_minus_lambda0": {
+        "same_seed_diff_us": {
+          "0": 75.64799999999968,
+          "1": 39.7800000000002,
+          "2": -15.744000000000142,
+          "3": 194.61199999999963,
+          "4": 31.140000000000327,
+          "5": 109.80000000000018,
+          "6": 82.07999999999993,
+          "7": 96.22800000000007,
+          "8": 79.58399999999983,
+          "9": 117.61200000000008
+        },
+        "diff_us_min": -15.744000000000142,
+        "diff_us_median": 80.83199999999988,
+        "diff_us_max": 194.61199999999963,
+        "rel_median": 0.028681746539949038,
+        "seeds_with_positive_diff": 9
+      },
+      "objective_minus_constraint": {
+        "same_seed_diff_us": {
+          "0": 154.788,
+          "1": 173.20800000000008,
+          "2": 79.72800000000007,
+          "3": 204.404,
+          "4": 128.64000000000033,
+          "5": 143.71199999999953,
+          "6": 143.08799999999974,
+          "7": 84.6840000000002,
+          "8": 130.45199999999977,
+          "9": 170.10000000000036
+        },
+        "diff_us_min": 79.72800000000007,
+        "diff_us_median": 143.39999999999964,
+        "diff_us_max": 204.404,
+        "rel_median": 0.05228752256975355,
+        "seeds_with_positive_diff": 10
+      }
+    }
+  },
+  "optimum_observation": {
+    "constraint": {
+      "acceptance_probability": 0.9958847736625996,
+      "conditional_optimum_probability": 0.01851851851851857,
+      "shot_optimum_probability": 0.018442310623381527,
+      "shots_for_95pct": 161,
+      "achieved_probability": 0.9500599967814988,
+      "expected_shots_to_first_optimum": 54.22314049586499,
+      "per_shot_duration_us": 2729.904,
+      "total_circuit_time_us": 439514.544,
+      "total_unitary_only_time_us": 439263.384,
+      "total_circuit_time_us_at_seed_median_duration": 440355.93
+    },
+    "lambda0": {
+      "acceptance_probability": 0.9958847736625522,
+      "conditional_optimum_probability": 0.01851851851851849,
+      "shot_optimum_probability": 0.01844231062338057,
+      "shots_for_95pct": 161,
+      "achieved_probability": 0.9500599967814906,
+      "expected_shots_to_first_optimum": 54.22314049586781,
+      "per_shot_duration_us": 2825.376,
+      "total_circuit_time_us": 454885.536,
+      "total_unitary_only_time_us": 454634.37600000005,
+      "total_circuit_time_us_at_seed_median_duration": 453207.59400000004
+    },
+    "objective": {
+      "acceptance_probability": 0.8226232957368453,
+      "conditional_optimum_probability": 0.24329349033210973,
+      "shot_optimum_probability": 0.20013889284832043,
+      "shots_for_95pct": 14,
+      "achieved_probability": 0.9561263143467862,
+      "expected_shots_to_first_optimum": 4.996530088521433,
+      "per_shot_duration_us": 2809.632,
+      "total_circuit_time_us": 39334.848,
+      "total_unitary_only_time_us": 39313.008,
+      "total_circuit_time_us_at_seed_median_duration": 40426.764
+    }
+  },
+  "elapsed_seconds": 281.3527796268463
+}

@@ -1,0 +1,116 @@
+{
+  "generated_at": "2026-10-30T19:37:19+0900",
+  "environment": {
+    "python": "3.11.1",
+    "python_executable": "python",
+    "os": "Windows 10 (10.0.19045)",
+    "cpu": "11th Gen Intel(R) Core(TM) i7-11700KF @ 3.60GHz",
+    "cpu_count": 16,
+    "packages": {
+      "numpy": "1.26.4",
+      "scipy": "1.17.1",
+      "qiskit": "1.2.4",
+      "qiskit_ibm_runtime": "0.30.0",
+      "matplotlib": null
+    }
+  },
+  "solver": {
+    "path": "paper\\analysis\\reproducibility\\solver_snapshot\\flexric\\xApp\\dqna_ts.py",
+    "sha256": "f494a86ea5965841bfd59c221d62e44feb1dc8571c36413164006f5980a98cbf",
+    "modified": false
+  },
+  "instance": "Round7 actual",
+  "lambda": 3.0,
+  "cap": 2,
+  "aa_iterations": 2,
+  "parameters": 12,
+  "structure": "fixed for (N,K)=(4,3); rate enters only through theta[u,c]",
+  "original_numeric_construction": {
+    "median_ms": 17.83445,
+    "p95_ms": 23.156075,
+    "min_ms": 16.351,
+    "reps": 100
+  },
+  "parameterised": {
+    "one_time_build_ms": 26.5156,
+    "angle_arithmetic_plus_bind": {
+      "median_ms": 3.3491,
+      "p95_ms": 8.31078,
+      "min_ms": 2.7892,
+      "reps": 100
+    },
+    "angle_arithmetic_only_us": {
+      "median_ms": 9.4,
+      "p95_ms": 12.804999999999996,
+      "min_ms": 8.200000000000001
+    },
+    "gate_count_original": {
+      "x": 89,
+      "mcx_recursive": 4,
+      "A_v5": 3,
+      "A_v5_dg": 2,
+      "h": 1
+    },
+    "gate_count_parameterised": {
+      "x": 89,
+      "mcx_recursive": 4,
+      "A_v5_param": 3,
+      "A_v5_param_dg": 2,
+      "h": 1
+    }
+  },
+  "statevector_agreement_original_vs_bound": {
+    "fidelity": 1.0000000000000102,
+    "max_abs_diff_raw": 0.0,
+    "max_abs_diff_phase_aligned": 0.0,
+    "max_abs_prob_diff": 0.0
+  },
+  "transpile_once_logical_basis": {
+    "basis": [
+      "rz",
+      "sx",
+      "x",
+      "cz"
+    ],
+    "transpile_ms": 13402.5122,
+    "parameters_surviving": 12,
+    "bind_after_transpile": {
+      "median_ms": 8.79585,
+      "p95_ms": 11.209514999999994,
+      "min_ms": 8.0278,
+      "reps": 30
+    },
+    "agreement_vs_original": {
+      "fidelity": 0.9999999999999556,
+      "max_abs_diff_raw": 0.15372751029735998,
+      "max_abs_diff_phase_aligned": 1.881385675532793e-14,
+      "max_abs_prob_diff": 4.884981308350689e-15
+    }
+  },
+  "transpile_once_ibm_fez_snapshot": {
+    "settings": "optimization_level=2, seed_transpiler=2, scheduling_method=asap, single copy (17 qubits)",
+    "parameterised": {
+      "transpile_ms": 30612.0048,
+      "parameters_surviving": 12,
+      "cz": 32877,
+      "depth": 74380,
+      "duration_dt": 732192,
+      "duration_ms": 2.928768,
+      "bind_after_fez_transpile": {
+        "median_ms": 182.5679,
+        "p95_ms": 224.73797,
+        "min_ms": 101.6522,
+        "reps": 30
+      }
+    },
+    "numeric_original": {
+      "transpile_ms": 30316.3732,
+      "parameters_surviving": 0,
+      "cz": 33090,
+      "depth": 70909,
+      "duration_dt": 702408,
+      "duration_ms": 2.809632
+    }
+  },
+  "elapsed_seconds": 280.54890751838684
+}

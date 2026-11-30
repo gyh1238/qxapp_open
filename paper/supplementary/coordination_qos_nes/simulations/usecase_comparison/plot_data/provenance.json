@@ -1,0 +1,146 @@
+{
+  "purpose": "Three-panel Fig. 5 comparison preserving existing TS and confirmed profile results",
+  "raw_rows": 3900,
+  "aggregate_rows": 39,
+  "panels": {
+    "ts": {
+      "label": "Traffic steering (existing Fig. 5)",
+      "seed_start_inclusive": 0,
+      "seed_stop_exclusive": 100,
+      "n": 100,
+      "capacities_per_domain": [
+        7,
+        7,
+        6
+      ],
+      "source": "Frozen raw CSV; unchanged original experiment"
+    },
+    "qos": {
+      "label": "QoS-weighted allocation",
+      "seed_start_inclusive": 100,
+      "seed_stop_exclusive": 200,
+      "n": 100,
+      "capacities_per_domain": [
+        7,
+        7,
+        6
+      ],
+      "utility_weights": [
+        1.0,
+        1.25,
+        1.5
+      ],
+      "class_probabilities": [
+        0.5,
+        0.3,
+        0.2
+      ],
+      "class_rng_component": 900,
+      "source": "Confirmed profile, with reconstructed hybrid L=1",
+      "model_scope": "Priority-weighted UE admission/steering; not a DRB assignment model"
+    },
+    "nes": {
+      "label": "Fixed-sleep allocation",
+      "seed_start_inclusive": 100,
+      "seed_stop_exclusive": 200,
+      "n": 100,
+      "capacities_per_domain": [
+        7,
+        7,
+        0
+      ],
+      "source": "Confirmed profile, with reconstructed hybrid L=1",
+      "model_scope": "Allocation after a predetermined O-RU sleep state; sleep decisions are not optimized"
+    }
+  },
+  "cohort_relationship": "Methods are matched within each panel. QoS and sleep share seeds 100..199. Existing TS uses 0..99, so the three panels are not a matched cross-profile comparison.",
+  "selection_history": "Two profiles chosen after screening seeds 0..4; all confirmation outcomes retained.",
+  "configuration": {
+    "domains": 10,
+    "domain_grid": [
+      2,
+      5
+    ],
+    "orus_per_domain": 3,
+    "unique_ues": 86,
+    "internal_ues": 60,
+    "boundary_ues": 26,
+    "unchanged_per_ue_demand_range": [
+      2,
+      6
+    ],
+    "K": 16,
+    "shots": 1024,
+    "amplification_rounds": 22,
+    "normalization": "Per-seed, per-profile exact centralized optimum; aggregate is mean of normalized seed values",
+    "hybrid": "Utility-ranked measured top-16 portfolios with measured-gap coordination and frozen feasibility-only masked top-1 completion",
+    "baselines": "Frozen bounded slot-expanded Hungarian solver with greedy whole-UE repair",
+    "sampling": "Ideal finite-shot analytical amplified-probability emulation"
+  },
+  "stages": {
+    "hybrid_and_fixed": [
+      1.0,
+      1.5
+    ],
+    "negotiation_plotted": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "coordination_position": "1.5 is rendered as 1+delta_c, not an extra local execution",
+    "L1": "Initial non-overlapping safe core after duplicate boundary claims are removed",
+    "integer_stage_budget": "L permits at most L-1 additional local executions; actual used counts remain in raw data",
+    "L10_available_but_not_shown": "QoS and sleep confirmation includes L10; the comparison stops at L9 to match existing Fig. 5"
+  },
+  "aggregation": {
+    "implementation": "Frozen run_fig5.aggregate, invoked separately per panel",
+    "n_per_point": 100,
+    "ci": "Two-sided Student t 95% interval with df=99",
+    "t_critical": 1.984217
+  },
+  "reconstruction_validation": {
+    "reconstructed_hybrid_L1_cases": 200,
+    "coordinated_hybrid_recomputed_cases": 200,
+    "safe_and_coordinated_hybrid_capacity_and_conflict_validation": true,
+    "coordinated_hybrid_completion_metadata_matches_confirmation": true,
+    "max_coordinated_hybrid_normalized_abs_difference": 0.0,
+    "max_coordinated_hybrid_selected_pct_abs_difference": 0.0,
+    "central_optima": "Reused from validated prior confirmation; no new DP/MILP solve in this preparation",
+    "other_plans": "Stored results reused; original confirmation validation retained in criteria_confirmation.json",
+    "fixed_L1_derivation": "Same Hungarian safe core as negotiation L1",
+    "selected_ues_derivation": "Stored selected UID percentage multiplied by 86/100 and checked integral",
+    "absolute_tolerance": 1e-10,
+    "frozen_TS_aggregate_check": {
+      "numeric_fields_compared": 104,
+      "max_absolute_difference": 0.0
+    }
+  },
+  "environment": {
+    "python": "3.8.10 (tags/v3.8.10:3d8993a, May  3 2021, 11:48:03) [MSC v.1928 64 bit (AMD64)]",
+    "numpy": "1.23.5",
+    "scipy": "1.10.1"
+  },
+  "input_and_source_sha256": {
+    "paper\\supplementary\\coordination_qos_nes\\simulations\\usecase_comparison\\criteria_confirmation.json": "a9a57ba00d2b1937490a92e9f6319c2f65d948e9dbf63297bc45c663d3494bf9",
+    "paper\\supplementary\\coordination_qos_nes\\simulations\\usecase_comparison\\criteria_confirmation.csv": "1c6fb426769ebfe31156d6c44f7b87c318f19d0be48c417fa35e6098dad3f008",
+    "paper\\supplementary\\coordination_qos_nes\\simulations\\usecase_comparison\\criteria_probe.py": "7f5d3c8efd87a04a03eefe42f1b7a53d6dec65f56db9a5f4f30e655bb26af202",
+    "paper\\supplementary\\coordination_qos_nes\\simulations\\usecase_comparison\\confirm_profiles.py": "1bef28d8b8ccf15c6f45773a67e52059efdca1fa696d7c6802af66659903920e",
+    "paper\\supplementary\\coordination_qos_nes\\simulations\\usecase_comparison\\inputs\\ts_fig5_raw.csv": "a40b9275ed823f950e5e78030d66f6eeb8886910d965a70840e2b40c848238ef",
+    "paper\\supplementary\\coordination_qos_nes\\simulations\\usecase_comparison\\inputs\\ts_fig5_final_aggregated.csv": "7b4769d658f14f0bd99e961bd14557d3efca6d31efac1673bf5de5e8cab01307",
+    "paper\\supplementary\\coordination_qos_nes\\simulations\\usecase_comparison\\inputs\\ts_fig5_final_summary.json": "b2a7521bc9195aa59c021ea0f03d53a2fc67b69402157365f7b0fbd94e51d497",
+    "paper\\manuscript\\Fig_5\\simulations\\workload\\runner\\run_fig5.py": "d6454d6e03c0c986d8d19a6c076cba378354f6978558a686dae9564a82808ab8",
+    "paper\\manuscript\\Fig_5\\simulations\\workload\\scenario\\fig5_scenario.py": "4e3ad746829edfa7f6d1b739a76e50c5e4e21de88e07ddd2e989fc7508e891a2",
+    "revision\\usecase_comparison\\prepare_plot_data.py": "6b77d6025c412291616707e351cbac670905e02831635a0bd6df60572fdde68c"
+  },
+  "output_sha256": {
+    "paper\\supplementary\\coordination_qos_nes\\simulations\\usecase_comparison\\plot_data\\fig5_three_panel_raw.csv": "e2f2346272e7d51d419ba3fee685c44319c49d40618ee33e078a6129ec65427e",
+    "paper\\supplementary\\coordination_qos_nes\\simulations\\usecase_comparison\\plot_data\\fig5_three_panel_aggregated.csv": "1599001f0f80258fe2aa5bbcfedef77f020ab69ec63cfdd2e475ef280f869c4b"
+  },
+  "elapsed_seconds": 30.163871
+}

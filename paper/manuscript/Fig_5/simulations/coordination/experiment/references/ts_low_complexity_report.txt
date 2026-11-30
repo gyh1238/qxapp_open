@@ -1,0 +1,17 @@
+invalid or over-optimum rows 0 of 10080
+method mean_quality min_quality share>=99 | median_us at N=20 50 100 200 400 | S=1 crossing | exact-style cubic fit
+exact_hungarian 100.0 100.0 1.0 | 12.598 108.097 521.531 6155.736 24884.751 | crossing S=1 6
+link_order 98.643 84.82 0.465 | 1.637 14.325 69.719 334.493 1644.974 | crossing S=1 27
+link_swap 99.776 98.39 0.984 | 3.534 24.622 117.02 498.728 5836.161 | crossing S=1 12
+regret 99.738 96.58 0.936 | 2.221 10.328 34.572 116.445 418.077 | crossing S=1 23
+regret_swap 99.905 98.85 0.999 | 2.288 14.139 66.418 278.948 1108.122 | crossing S=1 21
+ue_order 95.173 15.53 0.237 | 0.158 0.652 2.13 7.508 27.875 | crossing S=1 None
+exact log-log slope (N>=50) 2.727 coefficient ns 2.0707
+exact coefficient at N=400 as c*N^3 ns 0.3888 at N=20 1.5747
+S 1 {'exact_hungarian': 6, 'link_order': 27, 'link_swap': 12, 'regret': 23, 'regret_swap': 21, 'ue_order': None}
+S 4 {'exact_hungarian': 18, 'link_order': 99, 'link_swap': 59, 'regret': 322, 'regret_swap': 103, 'ue_order': None}
+S 7 {'exact_hungarian': 24, 'link_order': 165, 'link_swap': 103, 'regret': None, 'regret_swap': 195, 'ue_order': None}
+S 14 {'exact_hungarian': 49, 'link_order': 314, 'link_swap': 220, 'regret': None, 'regret_swap': None, 'ue_order': None}
+S 19 {'exact_hungarian': 64, 'link_order': None, 'link_swap': 289, 'regret': None, 'regret_swap': None, 'ue_order': None}
+S 114 {'exact_hungarian': 190, 'link_order': None, 'link_swap': None, 'regret': None, 'regret_swap': None, 'ue_order': None}
+

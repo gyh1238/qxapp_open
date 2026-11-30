@@ -1,0 +1,39 @@
+[dist] constraint P(acc)=0.995884773663 P(opt|acc)=0.018518518519 P(opt)=0.018442310623 max|diff| vs CSV=1.58e-15 accepted infeasible=5.6e-32
+[dist] lambda0    P(acc)=0.995884773663 P(opt|acc)=0.018518518519 P(opt)=0.018442310623 max|diff| vs CSV=1.57e-15 accepted infeasible=7.6e-32
+[dist] objective  P(acc)=0.822623295737 P(opt|acc)=0.243293490332 P(opt)=0.200138892848 max|diff| vs CSV=4.99e-15 accepted infeasible=9.2e-32
+[dist] reference vs builder fidelity 1.000000000000010; constraint vs lambda0 max|diff| 1.0e-15
+[struct] constraint logical {'ccx': 140, 'ch': 20, 'h': 1, 'mcx': 370, 'mcx_recursive': 4, 'ry': 20, 'x': 507} unrouted o0 cz=12244 o2 cz=12096
+[struct] lambda0    logical {'ccx': 140, 'ch': 20, 'h': 1, 'mcx': 370, 'mcx_recursive': 4, 'ry': 20, 'x': 539} unrouted o0 cz=12552 o2 cz=12404
+[struct] objective  logical {'ccx': 220, 'ch': 20, 'h': 1, 'mcx': 370, 'mcx_recursive': 4, 'ry': 100, 'x': 639} unrouted o0 cz=13032 o2 cz=12884
+[fez] constraint seed=0 cz=30517 depth=69429 dur=2733.132us unitary_end=2731.572us (27s)
+[fez] constraint seed=1 cz=30224 depth=69028 dur=2725.416us unitary_end=2723.856us (27s)
+[fez] constraint seed=2 cz=30597 depth=69202 dur=2729.904us unitary_end=2728.344us (27s)
+[fez] constraint seed=3 cz=30939 depth=68976 dur=2737.128us unitary_end=2735.568us (27s)
+[fez] constraint seed=4 cz=30432 depth=69512 dur=2758.692us unitary_end=2757.132us (27s)
+[fez] constraint seed=5 cz=30478 depth=69242 dur=2728.632us unitary_end=2727.072us (27s)
+[fez] constraint seed=6 cz=30565 depth=69629 dur=2756.628us unitary_end=2755.068us (26s)
+[fez] constraint seed=7 cz=30473 depth=70503 dur=2797.476us unitary_end=2795.916us (27s)
+[fez] constraint seed=8 cz=30601 depth=69817 dur=2767.992us unitary_end=2766.432us (26s)
+[fez] constraint seed=9 cz=30497 depth=68643 dur=2715.036us unitary_end=2713.476us (26s)
+[fez] lambda0    seed=0 cz=31819 depth=70832 dur=2812.272us unitary_end=2810.712us (27s)
+[fez] lambda0    seed=1 cz=31669 depth=72140 dur=2858.844us unitary_end=2857.284us (27s)
+[fez] lambda0    seed=2 cz=31976 depth=71093 dur=2825.376us unitary_end=2823.816us (27s)
+[fez] lambda0    seed=3 cz=30975 depth=69810 dur=2746.920us unitary_end=2745.360us (26s)
+[fez] lambda0    seed=4 cz=31771 depth=72341 dur=2856.192us unitary_end=2854.632us (27s)
+[fez] lambda0    seed=5 cz=30724 depth=70301 dur=2762.544us unitary_end=2760.984us (26s)
+[fez] lambda0    seed=6 cz=31031 depth=71348 dur=2817.636us unitary_end=2816.076us (26s)
+[fez] lambda0    seed=7 cz=31626 depth=70756 dur=2785.932us unitary_end=2784.372us (27s)
+[fez] lambda0    seed=8 cz=31261 depth=71222 dur=2818.860us unitary_end=2817.300us (27s)
+[fez] lambda0    seed=9 cz=30738 depth=70196 dur=2767.524us unitary_end=2765.964us (26s)
+[fez] objective  seed=0 cz=33022 depth=72716 dur=2887.920us unitary_end=2886.360us (28s)
+[fez] objective  seed=1 cz=32945 depth=72598 dur=2898.624us unitary_end=2897.064us (27s)
+[fez] objective  seed=2 cz=33090 depth=70909 dur=2809.632us unitary_end=2808.072us (28s)
+[fez] objective  seed=3 cz=32974 depth=73207 dur=2941.532us unitary_end=2939.972us (28s)
+[fez] objective  seed=4 cz=32830 depth=72532 dur=2887.332us unitary_end=2885.772us (28s)
+[fez] objective  seed=5 cz=32557 depth=72361 dur=2872.344us unitary_end=2870.784us (28s)
+[fez] objective  seed=6 cz=32472 depth=73512 dur=2899.716us unitary_end=2898.156us (28s)
+[fez] objective  seed=7 cz=32936 depth=72262 dur=2882.160us unitary_end=2880.600us (28s)
+[fez] objective  seed=8 cz=33105 depth=72857 dur=2898.444us unitary_end=2896.884us (27s)
+[fez] objective  seed=9 cz=32817 depth=72956 dur=2885.136us unitary_end=2883.576us (26s)
+[fez] objective seed 2 matches historical single-copy record: True
+done (281s)

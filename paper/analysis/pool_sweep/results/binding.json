@@ -1,0 +1,924 @@
+{
+  "generated_at": "2026-10-30T21:14:23+0900",
+  "environment": {
+    "python": "3.11.1",
+    "python_executable": "python",
+    "os": "Windows 10 (10.0.19045)",
+    "cpu": "11th Gen Intel(R) Core(TM) i7-11700KF @ 3.60GHz",
+    "cpu_count": 16,
+    "packages": {
+      "numpy": "1.26.4",
+      "scipy": "1.17.1",
+      "qiskit": "1.2.4",
+      "qiskit_ibm_runtime": "0.30.0",
+      "matplotlib": null
+    }
+  },
+  "solver": {
+    "path": "paper\\analysis\\reproducibility\\solver_snapshot\\flexric\\xApp\\dqna_ts.py",
+    "sha256": "f494a86ea5965841bfd59c221d62e44feb1dc8571c36413164006f5980a98cbf",
+    "modified": false
+  },
+  "base_script": "scripts/param_circuit.py (imported unchanged: builders, angles, Fez snapshot loader)",
+  "instance": "Round7 actual",
+  "lambda": 3.0,
+  "cap": 2,
+  "aa_iterations": 2,
+  "parameters": 12,
+  "backend": "ibm_fez snapshot (fez/snapshot, FakeBackendV2), optimization_level=2, seed_transpiler=2, 1 copy (17 qubits, 15 measured)",
+  "timing": {
+    "clock": "time.perf_counter_ns",
+    "warmups": 3,
+    "reps_paths_i_to_iii": 50,
+    "reps_path_iv": 30,
+    "gc": "default (not disabled), as T8",
+    "angle_arithmetic": "excluded in (i)-(iii) as in T8 (d); T8 angle arithmetic median 9.4 us",
+    "machine_state": "run alone (no other Python jobs)"
+  },
+  "one_time_ms": {
+    "i_fez_transpile_asap_parameter": 18296.953,
+    "ii_fez_transpile_asap_parametervector": 17856.1021,
+    "iii_fez_transpile_no_scheduling": 15182.7753,
+    "probe_logical_basis_transpile": 8793.9632
+  },
+  "scheduling_stage_passes_iii": [
+    "TimeUnitConversion",
+    "ASAPScheduleAnalysis",
+    "InstructionDurationCheck",
+    "ConditionalController",
+    "ValidatePulseGates",
+    "PadDelay"
+  ],
+  "templates": {
+    "i_template": {
+      "num_qubits": 156,
+      "instructions": 153787,
+      "cz": 32877,
+      "delay": 19163,
+      "depth": 74380,
+      "parameters": 12,
+      "parameterized_gates": 120,
+      "count_ops": {
+        "sx": 68274,
+        "cz": 32877,
+        "rz": 32863,
+        "delay": 19163,
+        "x": 595,
+        "measure": 15
+      },
+      "duration_dt": 732192,
+      "duration_ms": 2.928768
+    },
+    "ii_template": {
+      "num_qubits": 156,
+      "instructions": 153787,
+      "cz": 32877,
+      "delay": 19163,
+      "depth": 74380,
+      "parameters": 12,
+      "parameterized_gates": 120,
+      "count_ops": {
+        "sx": 68274,
+        "cz": 32877,
+        "rz": 32863,
+        "delay": 19163,
+        "x": 595,
+        "measure": 15
+      },
+      "duration_dt": 732192,
+      "duration_ms": 2.928768
+    },
+    "iii_template_unscheduled": {
+      "num_qubits": 156,
+      "instructions": 134624,
+      "cz": 32877,
+      "delay": 0,
+      "depth": 73673,
+      "parameters": 12,
+      "parameterized_gates": 120,
+      "count_ops": {
+        "sx": 68274,
+        "cz": 32877,
+        "rz": 32863,
+        "x": 595,
+        "measure": 15
+      },
+      "duration_dt": null
+    },
+    "probe_logical_basis": {
+      "num_qubits": 17,
+      "instructions": 60792,
+      "cz": 13124,
+      "delay": 0,
+      "depth": 39586,
+      "parameters": 12,
+      "parameterized_gates": 120,
+      "count_ops": {
+        "sx": 26270,
+        "rz": 20439,
+        "cz": 13124,
+        "x": 959
+      },
+      "duration_dt": null
+    }
+  },
+  "paths": {
+    "i_t8_as_is": {
+      "description": "Fez transpile (level 2, seed 2, ASAP) once; assign_parameters({Parameter: float}) returns a bound copy",
+      "bind": {
+        "median_ms": 88.3231,
+        "p95_ms": 137.24142500000002,
+        "min_ms": 53.1793,
+        "max_ms": 149.6666,
+        "mean_ms": 92.18742,
+        "reps": 50,
+        "warmups": 3,
+        "samples_ms": [
+          136.948,
+          60.288,
+          115.0888,
+          63.3681,
+          128.8498,
+          113.5574,
+          53.2092,
+          131.1067,
+          55.1565,
+          58.2742,
+          137.4815,
+          54.8183,
+          125.4991,
+          54.0748,
+          134.6829,
+          54.8172,
+          128.4303,
+          113.2781,
+          54.0919,
+          126.1486,
+          55.426,
+          54.7581,
+          135.7813,
+          54.2245,
+          125.2292,
+          54.6082,
+          130.6768,
+          53.2451,
+          125.143,
+          53.8177,
+          125.0916,
+          53.1793,
+          125.3287,
+          54.1572,
+          133.5553,
+          59.7722,
+          149.6666,
+          57.7306,
+          128.7015,
+          56.0685,
+          126.3251,
+          56.2279,
+          125.753,
+          54.3374,
+          127.3309,
+          56.0809,
+          129.3568,
+          54.778,
+          56.2132,
+          137.637
+        ]
+      },
+      "bind_gc_collected_and_disabled_per_rep": {
+        "median_ms": 51.974900000000005,
+        "p95_ms": 57.39946,
+        "min_ms": 50.5021,
+        "max_ms": 62.6361,
+        "mean_ms": 52.634262,
+        "reps": 50,
+        "warmups": 3
+      },
+      "t8_reference": {
+        "median_ms": 182.5679,
+        "p95_ms": 224.73797,
+        "min_ms": 101.6522,
+        "reps": 30,
+        "warmups": 2,
+        "one_time_fez_transpile_ms": 30612.0048,
+        "cz": 32877,
+        "duration_dt": 732192,
+        "source": "results/param_circuit.json transpile_once_ibm_fez_snapshot.parameterised.bind_after_fez_transpile"
+      },
+      "one_time_transpile_ratio_vs_t8": 0.5977051525877195,
+      "median_ratio_vs_t8": 0.48378219829444274,
+      "p95_ratio_vs_t8": 0.6106730651700735,
+      "parameterized_gates_after_transpile": 120
+    },
+    "ii_parametervector_inplace": {
+      "description": "ParameterVector('theta', 12); Fez transpile (level 2, seed 2, ASAP) once; template.copy() outside the timer; assign_parameters({pv: list}, inplace=True)",
+      "bind": {
+        "median_ms": 0.9113,
+        "p95_ms": 1.2223,
+        "min_ms": 0.884,
+        "max_ms": 1.4215,
+        "mean_ms": 0.970308,
+        "reps": 50,
+        "warmups": 3,
+        "samples_ms": [
+          0.9237,
+          0.9438,
+          1.0015,
+          0.8944,
+          0.8902,
+          1.2341,
+          0.9643,
+          0.9032,
+          1.4215,
+          0.884,
+          0.8898,
+          0.9671,
+          0.9378,
+          0.8994,
+          1.075,
+          0.8859,
+          0.9135,
+          0.8989,
+          0.8958,
+          0.8976,
+          0.8944,
+          1.206,
+          0.901,
+          1.0273,
+          0.8939,
+          0.9471,
+          0.8976,
+          1.2102,
+          0.9077,
+          0.8937,
+          1.0364,
+          0.9728,
+          0.8845,
+          0.9884,
+          0.9091,
+          0.89,
+          0.898,
+          0.9048,
+          0.8904,
+          0.8961,
+          0.9495,
+          1.2322,
+          1.0897,
+          0.9835,
+          1.1765,
+          0.8925,
+          1.0785,
+          0.9208,
+          0.9219,
+          0.8994
+        ]
+      },
+      "bind_elementwise_dict": {
+        "median_ms": 0.9057999999999999,
+        "p95_ms": 1.10031,
+        "min_ms": 0.8845,
+        "max_ms": 1.1873,
+        "mean_ms": 0.941486,
+        "reps": 50,
+        "warmups": 3
+      },
+      "inplace_on_path_i_template_individual_parameters": {
+        "median_ms": 0.9349000000000001,
+        "p95_ms": 1.131395,
+        "min_ms": 0.8909,
+        "max_ms": 1.7421,
+        "mean_ms": 0.977362,
+        "reps": 50,
+        "warmups": 3
+      },
+      "template_copy_outside_timer": {
+        "median_ms": 55.4678,
+        "p95_ms": 148.606805,
+        "min_ms": 51.0868,
+        "max_ms": 154.522,
+        "mean_ms": 88.39927600000001,
+        "reps": 50,
+        "warmups": 3
+      },
+      "parameterized_gates_after_transpile": 120,
+      "template_vs_i": {
+        "cz": [
+          32877,
+          32877
+        ],
+        "duration_dt": [
+          732192,
+          732192
+        ],
+        "depth": [
+          74380,
+          74380
+        ],
+        "instructions": [
+          153787,
+          153787
+        ]
+      }
+    },
+    "iii_bind_then_asap_schedule": {
+      "description": "Fez transpile (level 2, seed 2, no scheduling) once; per instance assign_parameters (copy) then the preset ASAP scheduling stage (layout re-attached)",
+      "bind_plus_schedule": {
+        "median_ms": 3675.3005000000003,
+        "p95_ms": 3922.5711199999996,
+        "min_ms": 3366.3475,
+        "max_ms": 4203.17,
+        "mean_ms": 3651.5201880000004,
+        "reps": 50,
+        "warmups": 3,
+        "samples_ms": [
+          3422.066,
+          3366.3475,
+          3710.0234,
+          3527.658,
+          3401.6006,
+          3497.9554,
+          3538.7418,
+          3373.0554,
+          3717.0457,
+          3793.6212,
+          3605.2008,
+          3513.2105,
+          3585.7925,
+          3765.7774,
+          3457.374,
+          3588.5154,
+          3641.1433,
+          3418.6582,
+          3381.4527,
+          3607.147,
+          3411.0616,
+          3694.5271,
+          3481.2112,
+          3542.7885,
+          3570.1207,
+          3427.6119,
+          3419.9516,
+          3713.6466,
+          3691.8797,
+          3825.6804,
+          3761.953,
+          3827.0826,
+          3785.1443,
+          3831.7573,
+          3710.6919,
+          4203.17,
+          3974.6876,
+          3858.8732,
+          3690.5595,
+          3827.2796,
+          3785.6067,
+          3675.6264,
+          3551.2856,
+          3753.6292,
+          3674.9746,
+          3817.023,
+          3645.3527,
+          3801.4626,
+          3985.5201,
+          3723.4634
+        ]
+      },
+      "bind_only": {
+        "median_ms": 9.274450000000002,
+        "p95_ms": 12.060505,
+        "min_ms": 8.7202,
+        "max_ms": 176.0283,
+        "mean_ms": 12.891728,
+        "reps": 50,
+        "warmups": 3
+      },
+      "bind_inplace_only": {
+        "median_ms": 0.9729000000000001,
+        "p95_ms": 1.345525,
+        "min_ms": 0.8743,
+        "max_ms": 1.4405,
+        "mean_ms": 1.023644,
+        "reps": 50,
+        "warmups": 3
+      },
+      "schedule_only": {
+        "median_ms": 3353.5384999999997,
+        "p95_ms": 3451.58465,
+        "min_ms": 3227.7481,
+        "max_ms": 3485.8292,
+        "mean_ms": 3352.838188,
+        "reps": 50,
+        "warmups": 3
+      },
+      "parameterized_gates_after_transpile": 120,
+      "bound_scheduled_equals_path_i_bound": {
+        "equal": true,
+        "instructions": 153787,
+        "max_param_abs_diff": 0.0,
+        "global_phase_equal": true
+      },
+      "unscheduled_template_equals_path_i_template_without_delays": {
+        "equal": false,
+        "reason": "instruction 28: sx vs sx"
+      },
+      "duration_dt_iii_vs_i": [
+        732192,
+        732192
+      ],
+      "cz_iii_vs_i": [
+        32877,
+        32877
+      ]
+    },
+    "iv_bind_then_full_transpile": {
+      "description": "assign_parameters on the logical circuit, then transpile(level 2, seed 2, ASAP) per instance",
+      "bind_plus_transpile": {
+        "median_ms": 17733.31895,
+        "p95_ms": 18226.39465,
+        "min_ms": 17445.7037,
+        "max_ms": 19041.145,
+        "mean_ms": 17800.32976333333,
+        "reps": 30,
+        "warmups": 3
+      },
+      "samples_ms": [
+        18179.4099,
+        17850.7511,
+        17845.8595,
+        17769.6295,
+        17744.163,
+        17726.2565,
+        17702.3892,
+        17867.6533,
+        17659.8111,
+        17740.3814,
+        17633.6932,
+        17519.0162,
+        17622.5277,
+        17652.856,
+        18208.8282,
+        17688.6178,
+        17752.0479,
+        17613.6255,
+        17666.316,
+        17840.1275,
+        17631.398,
+        17787.7624,
+        17994.6843,
+        17718.0193,
+        17484.5616,
+        17445.7037,
+        19041.145,
+        17854.592,
+        18240.7672,
+        17527.2989
+      ],
+      "distinct_results_over_reps": [
+        {
+          "cz": 32833,
+          "depth": 74133,
+          "duration_dt": 731388
+        }
+      ]
+    }
+  },
+  "bound_circuits": {
+    "i": {
+      "num_qubits": 156,
+      "instructions": 153787,
+      "cz": 32877,
+      "delay": 19163,
+      "depth": 74380,
+      "parameters": 0,
+      "parameterized_gates": 0,
+      "count_ops": {
+        "sx": 68274,
+        "cz": 32877,
+        "rz": 32863,
+        "delay": 19163,
+        "x": 595,
+        "measure": 15
+      },
+      "duration_dt": 732192,
+      "duration_ms": 2.928768
+    },
+    "ii": {
+      "num_qubits": 156,
+      "instructions": 153787,
+      "cz": 32877,
+      "delay": 19163,
+      "depth": 74380,
+      "parameters": 0,
+      "parameterized_gates": 0,
+      "count_ops": {
+        "sx": 68274,
+        "cz": 32877,
+        "rz": 32863,
+        "delay": 19163,
+        "x": 595,
+        "measure": 15
+      },
+      "duration_dt": 732192,
+      "duration_ms": 2.928768
+    },
+    "iii": {
+      "num_qubits": 156,
+      "instructions": 153787,
+      "cz": 32877,
+      "delay": 19163,
+      "depth": 74380,
+      "parameters": 0,
+      "parameterized_gates": 0,
+      "count_ops": {
+        "sx": 68274,
+        "cz": 32877,
+        "rz": 32863,
+        "delay": 19163,
+        "x": 595,
+        "measure": 15
+      },
+      "duration_dt": 732192,
+      "duration_ms": 2.928768
+    },
+    "iv": {
+      "num_qubits": 156,
+      "instructions": 153236,
+      "cz": 32833,
+      "delay": 19141,
+      "depth": 74133,
+      "parameters": 0,
+      "parameterized_gates": 0,
+      "count_ops": {
+        "sx": 68100,
+        "cz": 32833,
+        "rz": 32551,
+        "delay": 19141,
+        "x": 596,
+        "measure": 15
+      },
+      "duration_dt": 731388,
+      "duration_ms": 2.925552
+    }
+  },
+  "scaling_probe": {
+    "logical_basis_transpile": {
+      "instructions": 60792,
+      "num_qubits": 17,
+      "parameterized_gates": 120,
+      "copy": {
+        "median_ms": 4.2666,
+        "p95_ms": 4.9032599999999995,
+        "min_ms": 3.1878,
+        "max_ms": 86.8327,
+        "mean_ms": 6.000762,
+        "reps": 50,
+        "warmups": 3
+      },
+      "assign_copy": {
+        "median_ms": 5.09185,
+        "p95_ms": 5.80998,
+        "min_ms": 4.2115,
+        "max_ms": 101.988,
+        "mean_ms": 6.881602,
+        "reps": 50,
+        "warmups": 3
+      },
+      "assign_inplace": {
+        "median_ms": 0.89085,
+        "p95_ms": 1.1076199999999998,
+        "min_ms": 0.8011,
+        "max_ms": 106.3206,
+        "mean_ms": 3.0087900000000003,
+        "reps": 50,
+        "warmups": 3
+      },
+      "assign_copy_us_per_parameterized_gate": 42.43208333333334,
+      "assign_inplace_us_per_parameterized_gate": 7.42375,
+      "assign_copy_us_per_instruction": 0.0837585537570733,
+      "copy_us_per_instruction": 0.07018357678641927
+    },
+    "fez_unscheduled_iii": {
+      "instructions": 134624,
+      "num_qubits": 156,
+      "parameterized_gates": 120,
+      "copy": {
+        "median_ms": 7.7669999999999995,
+        "p95_ms": 9.11702,
+        "min_ms": 6.4405,
+        "max_ms": 158.7056,
+        "mean_ms": 10.764962,
+        "reps": 50,
+        "warmups": 3
+      },
+      "assign_copy": {
+        "median_ms": 8.7394,
+        "p95_ms": 11.647959999999996,
+        "min_ms": 7.6279,
+        "max_ms": 160.7072,
+        "mean_ms": 11.942492,
+        "reps": 50,
+        "warmups": 3
+      },
+      "assign_inplace": {
+        "median_ms": 0.87555,
+        "p95_ms": 1.05337,
+        "min_ms": 0.8483,
+        "max_ms": 166.6202,
+        "mean_ms": 4.2117320000000005,
+        "reps": 50,
+        "warmups": 3
+      },
+      "assign_copy_us_per_parameterized_gate": 72.82833333333333,
+      "assign_inplace_us_per_parameterized_gate": 7.296250000000001,
+      "assign_copy_us_per_instruction": 0.06491710244830044,
+      "copy_us_per_instruction": 0.05769402186831471
+    },
+    "fez_scheduled_i": {
+      "instructions": 153787,
+      "num_qubits": 156,
+      "parameterized_gates": 120,
+      "copy": {
+        "median_ms": 55.14065,
+        "p95_ms": 321.41242,
+        "min_ms": 50.57,
+        "max_ms": 329.2995,
+        "mean_ms": 86.600258,
+        "reps": 50,
+        "warmups": 3
+      },
+      "assign_copy": {
+        "median_ms": 54.7455,
+        "p95_ms": 313.148795,
+        "min_ms": 51.4201,
+        "max_ms": 340.6872,
+        "mean_ms": 86.764346,
+        "reps": 50,
+        "warmups": 3
+      },
+      "assign_inplace": {
+        "median_ms": 0.9006000000000001,
+        "p95_ms": 1.052695,
+        "min_ms": 0.8853,
+        "max_ms": 1.1817,
+        "mean_ms": 0.932738,
+        "reps": 50,
+        "warmups": 3
+      },
+      "assign_copy_us_per_parameterized_gate": 456.2125,
+      "assign_inplace_us_per_parameterized_gate": 7.505,
+      "assign_copy_us_per_instruction": 0.3559826253194353,
+      "copy_us_per_instruction": 0.3585520882779429
+    },
+    "logical_basis_concatenated_n_times": {
+      "construction": "logical-basis transpiled circuit composed n times on the same 17 qubits (parameterized gates = 120 n)",
+      "1": {
+        "instructions": 60792,
+        "parameterized_gates": 120,
+        "assign_copy": {
+          "median_ms": 5.5241,
+          "p95_ms": 7.68973,
+          "min_ms": 4.1539,
+          "max_ms": 91.7785,
+          "mean_ms": 7.50564,
+          "reps": 50,
+          "warmups": 3
+        },
+        "assign_inplace": {
+          "median_ms": 0.93815,
+          "p95_ms": 1.624215,
+          "min_ms": 0.8269,
+          "max_ms": 104.5069,
+          "mean_ms": 3.0991739999999997,
+          "reps": 50,
+          "warmups": 3
+        },
+        "assign_inplace_us_per_parameterized_gate": 7.817916666666667,
+        "assign_copy_us_per_parameterized_gate": 46.034166666666664
+      },
+      "2": {
+        "instructions": 121584,
+        "parameterized_gates": 240,
+        "assign_copy": {
+          "median_ms": 10.58415,
+          "p95_ms": 15.135259999999997,
+          "min_ms": 8.465,
+          "max_ms": 178.0902,
+          "mean_ms": 14.406596,
+          "reps": 50,
+          "warmups": 3
+        },
+        "assign_inplace": {
+          "median_ms": 1.6673499999999999,
+          "p95_ms": 2.602309999999999,
+          "min_ms": 1.5917,
+          "max_ms": 221.0122,
+          "mean_ms": 6.153913999999999,
+          "reps": 50,
+          "warmups": 3
+        },
+        "assign_inplace_us_per_parameterized_gate": 6.947291666666667,
+        "assign_copy_us_per_parameterized_gate": 44.100625
+      },
+      "4": {
+        "instructions": 243168,
+        "parameterized_gates": 480,
+        "assign_copy": {
+          "median_ms": 22.182850000000002,
+          "p95_ms": 30.668134999999996,
+          "min_ms": 16.5997,
+          "max_ms": 327.533,
+          "mean_ms": 29.079748,
+          "reps": 50,
+          "warmups": 3
+        },
+        "assign_inplace": {
+          "median_ms": 3.25605,
+          "p95_ms": 4.924969999999998,
+          "min_ms": 3.11,
+          "max_ms": 444.4993,
+          "mean_ms": 12.24465,
+          "reps": 50,
+          "warmups": 3
+        },
+        "assign_inplace_us_per_parameterized_gate": 6.783437500000001,
+        "assign_copy_us_per_parameterized_gate": 46.21427083333334
+      },
+      "8": {
+        "instructions": 486336,
+        "parameterized_gates": 960,
+        "assign_copy": {
+          "median_ms": 41.9918,
+          "p95_ms": 44.638034999999995,
+          "min_ms": 32.6814,
+          "max_ms": 537.7773,
+          "mean_ms": 51.350018,
+          "reps": 50,
+          "warmups": 3
+        },
+        "assign_inplace": {
+          "median_ms": 6.2136499999999995,
+          "p95_ms": 7.153555,
+          "min_ms": 6.05,
+          "max_ms": 898.986,
+          "mean_ms": 24.242126,
+          "reps": 50,
+          "warmups": 3
+        },
+        "assign_inplace_us_per_parameterized_gate": 6.4725520833333325,
+        "assign_copy_us_per_parameterized_gate": 43.74145833333333
+      }
+    }
+  },
+  "binding_cost_per_parameterized_gate_us": {
+    "i_assign_copy": 736.0258333333333,
+    "ii_assign_inplace": 7.594166666666666,
+    "iii_assign_copy_unscheduled": 77.28708333333334,
+    "iii_assign_inplace_unscheduled": 8.1075
+  },
+  "correctness": {
+    "method": "dynamic-support exact statevector of the bound physical circuit (delays/barriers skipped; a qubit joins the state at its first CZ and is projected out when its reduced-state minimum eigenvalue <= 1e-12); 15-bit measured distribution in clbit order vs the logical AQ^2 distribution (original numeric circuit, Statevector, qubits 0-14); total variation distance",
+    "simulator_selftest": {
+      "circuit": "random 12-qubit rz/sx/x/cz, 600 gates, 5 measured (rng 20261030)",
+      "tvd_vs_qiskit_statevector": 5.048045315092509e-16,
+      "measured_physical_qubits": [
+        7,
+        2,
+        11,
+        0,
+        5
+      ],
+      "max_qubits_in_state": 12,
+      "product_projections": 28,
+      "discarded_weight_total": 2.7755575615628914e-17,
+      "discarded_weight_max": 2.7755575615628914e-17
+    },
+    "logical_reference_tvd_original_vs_bound_parameterised": 0.0,
+    "i": {
+      "tvd_vs_logical": 2.594112050481146e-14,
+      "tvd_vs_path_i": 0.0,
+      "measured_physical_qubits": [
+        48,
+        47,
+        64,
+        63,
+        68,
+        67,
+        78,
+        70,
+        49,
+        65,
+        69,
+        66,
+        57,
+        46,
+        89
+      ],
+      "max_qubits_in_state": 18,
+      "product_projections": 1720,
+      "discarded_weight_total": 2.356448369766927e-14,
+      "discarded_weight_max": 4.85722573273506e-16
+    },
+    "ii": {
+      "tvd_vs_logical": 2.594112050481146e-14,
+      "tvd_vs_path_i": 0.0,
+      "measured_physical_qubits": [
+        48,
+        47,
+        64,
+        63,
+        68,
+        67,
+        78,
+        70,
+        49,
+        65,
+        69,
+        66,
+        57,
+        46,
+        89
+      ],
+      "max_qubits_in_state": 18,
+      "product_projections": 1720,
+      "discarded_weight_total": 2.356448369766927e-14,
+      "discarded_weight_max": 4.85722573273506e-16
+    },
+    "iii": {
+      "tvd_vs_logical": 2.594112050481146e-14,
+      "tvd_vs_path_i": 0.0,
+      "measured_physical_qubits": [
+        48,
+        47,
+        64,
+        63,
+        68,
+        67,
+        78,
+        70,
+        49,
+        65,
+        69,
+        66,
+        57,
+        46,
+        89
+      ],
+      "max_qubits_in_state": 18,
+      "product_projections": 1720,
+      "discarded_weight_total": 2.356448369766927e-14,
+      "discarded_weight_max": 4.85722573273506e-16
+    },
+    "iv": {
+      "tvd_vs_logical": 2.6118013912604036e-14,
+      "tvd_vs_path_i": 3.5453517978187605e-15,
+      "measured_physical_qubits": [
+        48,
+        47,
+        64,
+        63,
+        68,
+        67,
+        78,
+        70,
+        49,
+        65,
+        69,
+        66,
+        57,
+        46,
+        89
+      ],
+      "max_qubits_in_state": 18,
+      "product_projections": 1714,
+      "discarded_weight_total": 2.3665965021013913e-14,
+      "discarded_weight_max": 3.885780586188048e-16
+    },
+    "negative_control_i_theta_0_1_plus_0.1": {
+      "tvd_vs_logical": 0.015172432200512481,
+      "tvd_vs_path_i": 0.015172432200511834,
+      "measured_physical_qubits": [
+        48,
+        47,
+        64,
+        63,
+        68,
+        67,
+        78,
+        70,
+        49,
+        65,
+        69,
+        66,
+        57,
+        46,
+        89
+      ],
+      "max_qubits_in_state": 18,
+      "product_projections": 1720,
+      "discarded_weight_total": 2.4022450695327146e-14,
+      "discarded_weight_max": 6.38378239159465e-16
+    }
+  },
+  "elapsed_seconds": 1294.1921474933624
+}
